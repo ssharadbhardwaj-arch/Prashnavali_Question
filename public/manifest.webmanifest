@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "श्री राम चरित मानस प्रश्नावली",
+  "short_name": "रामशलाका",
+  "description": "गोस्वामी तुलसीदास कृत श्रीरामचरितमानस पर आधारित पारंपरिक १५×१५ रामशलाका प्रश्नावली।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#C8501E",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

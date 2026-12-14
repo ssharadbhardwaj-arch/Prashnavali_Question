@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>श्री राम चरित मानस प्रश्नावली · Ramshalaka Prashnavali</title>
+    <meta
+      name="description"
+      content="गोस्वामी तुलसीदास कृत श्रीरामचरितमानस पर आधारित पारंपरिक १५×१५ रामशलाका प्रश्नावली। शांत मन से प्रश्न सोचें और चौपाई, अर्थ, संदर्भ व निष्कर्ष प्राप्त करें।"
+    />
+    <meta
+      name="keywords"
+      content="Ram Prashnavali, Ramshalaka, राम प्रश्नावली, रामशलाका, रामचरितमानस, चौपाई, Tulsidas, Gita Press"
+    />
+    <meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1322" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="राम प्रश्नावली" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="hi_IN" />
+    <meta property="og:locale:alternate" content="en_IN" />
+    <meta property="og:site_name" content="श्री राम प्रश्नावली" />
+    <meta property="og:title" content="श्री राम चरित मानस प्रश्नावली · Ramshalaka Prashnavali" />
+    <meta
+      property="og:description"
+      content="प्रभु श्री राम का स्मरण करें, १५×१५ ग्रिड से अक्षर चुनें और रामचरितमानस की चौपाई द्वारा आध्यात्मिक मार्गदर्शन प्राप्त करें।"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="श्री राम चरित मानस प्रश्नावली · Ramshalaka Prashnavali" />
+    <meta
+      name="twitter:description"
+      content="गोस्वामी तुलसीदास कृत श्रीरामचरितमानस पर आधारित पारंपरिक १५×१५ रामशलाका प्रश्नावली।"
+    />
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Google Fonts: Tiro Devanagari Hindi, Noto Serif Devanagari, Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&family=Poppins:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "श्री राम चरित मानस प्रश्नावली (Ramshalaka)",
+        "alternateName": "Shri Ram Prashnavali",
+        "inLanguage": ["hi", "en"],
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "All",
+        "description": "Traditional 15x15 Ramshalaka Prashnavali based on Goswami Tulsidas Ji's Shri Ramcharitmanas.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      }
+    </script>
+
+    <!-- Prevent theme flash on load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('prashnavali-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

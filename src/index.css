@@ -1,0 +1,152 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-parchment: #faf6ee;
+  --bg-surface: #fffdf9;
+  --bg-elevated: #f3ead9;
+  --text-ink: #291710;
+  --text-muted: #654534;
+  --accent-saffron: #c8501e;
+  --accent-maroon: #6b1d1d;
+  --accent-gold: #b8892d;
+}
+
+.dark {
+  --bg-parchment: #0e1322;
+  --bg-surface: #151c31;
+  --bg-elevated: #1c2540;
+  --text-ink: #f5efe4;
+  --text-muted: #b8afa2;
+  --accent-saffron: #e46b38;
+  --accent-maroon: #eab367;
+  --accent-gold: #dfb54e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-parchment);
+  color: var(--text-ink);
+  font-family: 'Poppins', 'Noto Serif Devanagari', sans-serif;
+  transition: background-color 200ms ease, color 200ms ease;
+  min-height: 100vh;
+}
+
+.font-devanagari-display {
+  font-family: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
+}
+
+.font-devanagari-serif {
+  font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Hindi', serif;
+}
+
+/* 15x15 Ramshalaka Grid */
+.prashnavali-grid-15 {
+  display: grid;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+}
+
+/* Subtle archival temple corner glow */
+.temple-frame {
+  background-image:
+    radial-gradient(circle at 0 0, rgba(184, 137, 45, 0.16) 0, transparent 24%),
+    radial-gradient(circle at 100% 0, rgba(184, 137, 45, 0.16) 0, transparent 24%),
+    radial-gradient(circle at 0 100%, rgba(184, 137, 45, 0.16) 0, transparent 24%),
+    radial-gradient(circle at 100% 100%, rgba(184, 137, 45, 0.16) 0, transparent 24%);
+}
+
+.dark .temple-frame {
+  background-image:
+    radial-gradient(circle at 0 0, rgba(223, 181, 78, 0.12) 0, transparent 26%),
+    radial-gradient(circle at 100% 0, rgba(223, 181, 78, 0.12) 0, transparent 26%),
+    radial-gradient(circle at 0 100%, rgba(223, 181, 78, 0.12) 0, transparent 26%),
+    radial-gradient(circle at 100% 100%, rgba(223, 181, 78, 0.12) 0, transparent 26%);
+}
+
+/* Balanced headlines without orphan words */
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+/* Print optimization for Chaupai result manuscript */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #1c130d !important;
+  }
+
+  .print-manuscript {
+    box-shadow: none !important;
+    border: 2px solid #b8892d !important;
+    background: #ffffff !important;
+  }
+}
+
+/* Smooth 60fps compositor-only animations */
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes diyaRipple {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.8);
+  }
+}
+
+@keyframes diyaBreath {
+  0%,
+  100% {
+    opacity: 0.86;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.07);
+  }
+}
+
+.animate-fade-rise {
+  animation: fadeRise 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-diya-ripple {
+  animation: diyaRipple 450ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-diya-breath {
+  animation: diyaBreath 2.6s ease-in-out infinite;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

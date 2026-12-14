@@ -1,0 +1,6 @@
+{
+  "name": "श्री राम चरित मानस प्रश्नावली · Ramshalaka",
+  "description": "गोस्वामी तुलसीदास कृत श्रीरामचरितमानस पर आधारित पारंपरिक १५×१५ रामशलाका प्रश्नावली। शांत मन से प्रश्न सोचें और चौपाई, अर्थ, संदर्भ व निष्कर्ष प्राप्त करें।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

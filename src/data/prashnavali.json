@@ -1,0 +1,272 @@
+{
+  "_TODO": "TODO: replace with verified Gita Press data — यह केवल प्लेसहोल्डर डेटा है। कृपया गीता प्रेस, गोरखपुर के श्रीरामचरितमानस संस्करण से सत्यापित २२५ देवनागरी अक्षर एवं ९ चौपाइयाँ यहाँ दर्ज करें।",
+  "meta": {
+    "sourceHi": "गीता प्रेस, गोरखपुर संस्करण (सत्यापन लंबित · TODO: replace with verified Gita Press data)",
+    "sourceEn": "Gita Press, Gorakhpur Edition (Pending verification · TODO: replace with verified Gita Press data)",
+    "gridSize": 15,
+    "totalCells": 225,
+    "stepInterval": 9
+  },
+  "grid": [
+    "अ", "आ", "इ", "ई", "उ", "ऊ", "ए", "ऐ", "ओ", "औ", "क", "ख", "ग", "घ", "ङ",
+    "च", "छ", "ज", "झ", "ञ", "ट", "ठ", "ड", "ढ", "ण", "त", "थ", "द", "ध", "न",
+    "प", "फ", "ब", "भ", "म", "य", "र", "ल", "व", "श", "ष", "स", "ह", "क्ष", "त्र",
+    "अ", "आ", "इ", "ई", "उ", "ऊ", "ए", "ऐ", "ओ", "औ", "क", "ख", "ग", "घ", "ङ",
+    "च", "छ", "ज", "झ", "ञ", "ट", "ठ", "ड", "ढ", "ण", "त", "थ", "द", "ध", "न",
+    "प", "फ", "ब", "भ", "म", "य", "र", "ल", "व", "श", "ष", "स", "ह", "क्ष", "त्र",
+    "अ", "आ", "इ", "ई", "उ", "ऊ", "ए", "ऐ", "ओ", "औ", "क", "ख", "ग", "घ", "ङ",
+    "च", "छ", "ज", "झ", "ञ", "ट", "ठ", "ड", "ढ", "ण", "त", "थ", "द", "ध", "न",
+    "प", "फ", "ब", "भ", "म", "य", "र", "ल", "व", "श", "ष", "स", "ह", "क्ष", "त्र",
+    "अ", "आ", "इ", "ई", "उ", "ऊ", "ए", "ऐ", "ओ", "औ", "क", "ख", "ग", "घ", "ङ",
+    "च", "छ", "ज", "झ", "ञ", "ट", "ठ", "ड", "ढ", "ण", "त", "थ", "द", "ध", "न",
+    "प", "फ", "ब", "भ", "म", "य", "र", "ल", "व", "श", "ष", "स", "ह", "क्ष", "त्र",
+    "अ", "आ", "इ", "ई", "उ", "ऊ", "ए", "ऐ", "ओ", "औ", "क", "ख", "ग", "घ", "ङ",
+    "च", "छ", "ज", "झ", "ञ", "ट", "ठ", "ड", "ढ", "ण", "त", "थ", "द", "ध", "न",
+    "प", "फ", "ब", "भ", "म", "य", "र", "ल", "व", "श", "ष", "स", "ह", "क्ष", "त्र"
+  ],
+  "chaupais": [
+    {
+      "number": 1,
+      "titleHi": "प्रथम चौपाई",
+      "titleEn": "First Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई १ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई १ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार प्रथम चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the first chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "बालकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Balakanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "shubh",
+        "labelHi": "शुभ फल",
+        "labelEn": "Auspicious",
+        "summaryHi": "शुभ और मंगलमय कार्य-सिद्धि से संबंधित गीता प्रेस आधारित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified auspicious guidance and outcome inference here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 2,
+      "titleHi": "द्वितीय चौपाई",
+      "titleEn": "Second Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई २ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई २ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार द्वितीय चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the second chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "अयोध्याकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Ayodhyakanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "sadharan",
+        "labelHi": "साधारण · धैर्य",
+        "labelEn": "Moderate · Patience",
+        "summaryHi": "धैर्य, संयम और निरंतर प्रयत्न से संबंधित गीता प्रेस आधारित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified moderate/patience guidance inference here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 3,
+      "titleHi": "तृतीय चौपाई",
+      "titleEn": "Third Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ३ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ३ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार तृतीय चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the third chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "बालकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Balakanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "shubh",
+        "labelHi": "शुभ फल",
+        "labelEn": "Auspicious",
+        "summaryHi": "सत्प्रयास और ईश्वर कृपा से कार्य की सिद्धि से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified auspicious inference for the third chaupai here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 4,
+      "titleHi": "चतुर्थ चौपाई",
+      "titleEn": "Fourth Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ४ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ४ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार चतुर्थ चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the fourth chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "सुन्दरकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Sundarkanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "saavdhani",
+        "labelHi": "सावधानी · प्रतीक्षा",
+        "labelEn": "Caution · Wait",
+        "summaryHi": "सावधानी रखने और अनुकूल समय की प्रतीक्षा करने से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified caution and reflection inference here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 5,
+      "titleHi": "पञ्चम चौपाई",
+      "titleEn": "Fifth Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ५ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ५ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार पञ्चम चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the fifth chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "सुन्दरकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Sundarkanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "shubh",
+        "labelHi": "शुभ फल",
+        "labelEn": "Auspicious",
+        "summaryHi": "सफलता, उत्साह और मंगल परिणाम से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified auspicious inference for the fifth chaupai here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 6,
+      "titleHi": "षष्ठ चौपाई",
+      "titleEn": "Sixth Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ६ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ६ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार षष्ठ चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the sixth chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "अयोध्याकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Ayodhyakanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "sadharan",
+        "labelHi": "साधारण · विवेक",
+        "labelEn": "Moderate · Discernment",
+        "summaryHi": "विवेक, संतुलित निर्णय और धैर्य से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified discernment and steady effort inference here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 7,
+      "titleHi": "सप्तम चौपाई",
+      "titleEn": "Seventh Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ७ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ७ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार सप्तम चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the seventh chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "बालकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Balakanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "shubh",
+        "labelHi": "शुभ फल",
+        "labelEn": "Auspicious",
+        "summaryHi": "भक्ति, कृपा और कल्याणकारी फल से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified auspicious guidance for the seventh chaupai here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 8,
+      "titleHi": "अष्टम चौपाई",
+      "titleEn": "Eighth Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ८ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ८ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार अष्टम चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the eighth chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "अरण्य / सुन्दरकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Aranya / Sundarkanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "saavdhani",
+        "labelHi": "सावधानी · चिन्तन",
+        "labelEn": "Caution · Reflection",
+        "summaryHi": "निर्णय से पूर्व शांत मन से पुनः विचार करने से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified caution and careful reflection inference here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    },
+    {
+      "number": 9,
+      "titleHi": "नवम चौपाई",
+      "titleEn": "Ninth Chaupai",
+      "lines": [
+        "TODO: replace with verified Gita Press data (चौपाई ९ — प्रथम पंक्ति)",
+        "TODO: replace with verified Gita Press data (चौपाई ९ — द्वितीय पंक्ति)"
+      ],
+      "meaningHi": "यहाँ गीता प्रेस, गोरखपुर संस्करण के अनुसार नवम चौपाई का सत्यापित हिन्दी अर्थ दर्ज करें। (TODO: replace with verified Gita Press data)",
+      "meaningEn": "Enter the verified English meaning of the ninth chaupai according to the Gita Press, Gorakhpur edition here. (TODO: replace with verified Gita Press data)",
+      "reference": {
+        "kandHi": "लंका / उत्तरकाण्ड (प्लेसहोल्डर संदर्भ)",
+        "kandEn": "Lanka / Uttarakanda (Placeholder Reference)",
+        "sankhyaHi": "दोहा / चौपाई संख्या: TODO",
+        "sankhyaEn": "Doha / Chaupai No.: TODO",
+        "editionHi": "गीता प्रेस, गोरखपुर संस्करण",
+        "editionEn": "Gita Press, Gorakhpur Edition"
+      },
+      "inference": {
+        "type": "shubh",
+        "labelHi": "शुभ फल",
+        "labelEn": "Auspicious",
+        "summaryHi": "श्री राम की कृपा से संकल्प पूर्ण होने से संबंधित सत्यापित निष्कर्ष यहाँ दर्ज करें। (TODO: replace with verified Gita Press data)",
+        "summaryEn": "Add the verified auspicious fulfillment inference here. (TODO: replace with verified Gita Press data)"
+      },
+      "audioUrl": ""
+    }
+  ]
+}
